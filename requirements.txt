@@ -1,0 +1,20 @@
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+pydantic==2.11.7
+pydantic-settings==2.4.0
+python-dotenv==1.1.1
+requests==2.32.3
+sqlalchemy==2.0.32
+pymysql==1.1.1
+wechatpayv3
+apscheduler==3.10.4
+# 在requirements.txt末尾添加
+passlib[bcrypt]==1.7.4
+websockets==11.0.3  # 添加这一行
+aiomysql
+tos
+psutil
+bcrypt==3.2.0
+pycryptodome==3.20.0
+qrcode
+Pillow==10.3.0

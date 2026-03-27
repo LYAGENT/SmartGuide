@@ -1,0 +1,6 @@
+# Ignore client logs
+static/
+
+# Ignore virtual environment
+venv/
+
